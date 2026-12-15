@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>CHRONODLE</title>
+        <link rel="stylesheet" href="/static/css/site.css" />
+        <script
+            type="module"
+            src="https://cdn.jsdelivr.net/gh/starfederation/datastar@v1.0.5/bundles/datastar.js"
+        ></script>
+        <script src="https://cdn.jsdelivr.net/npm/animejs/dist/bundles/anime.umd.min.js"></script>
+        <script>
+            const { animate } = anime;
+        </script>
+        <script type="module" src="/static/js/site.js"></script>
+    </head>
+
+    <body>
+        <div id="overlay" class="go gc"></div>
+        <div class="gg01d gf gc">
+            <div id="left" class="gc gt-s">
+                <a href="/">
+                    <h1 class="gt-xl">CHRONODLE</h1>
+                </a>
+                <input
+                    id="dropdown"
+                    data-bind="dropdown"
+                    data-on:input="@post('/dropdown')"
+                    placeholder="Search an agent"
+                />
+                <div id="dropdown_results"></div>
+                <!--do sse later-->
+            </div>
+            <div id="right" class="gc gt-xs">
+                <div id="answers">
+                    <div id="captions" class="gc">
+                        <div>Agent</div>
+                        <div>Cost</div>
+                        <div>Strength</div>
+                        <div>Durability</div>
+                        <div>Rarity</div>
+                        <div>Keywords</div>
+                        <div>Syndicate</div>
+                        <div>Set</div>
+                    </div>
+                    <div id="fake" class="gc surface">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </div>
+                </div>
+                <footer class="gc gt-xs">
+                    <p>No cookies. No AI. <a href="/feedback">Feedback?</a></p>
+                </footer>
+            </div>
+        </div>
+    </body>
+</html>

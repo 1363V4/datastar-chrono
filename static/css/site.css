@@ -1,0 +1,214 @@
+@import url("gold.css");
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Audiowide&family=Rajdhani:wght@500;600;700&display=swap");
+
+:root {
+    --bg: #090d13;
+    --surface: #111923;
+    --surface-raised: #192532;
+
+    --primary: #55d9f5;
+    --secondary: #8b78f5;
+
+    --text: #f3f6fa;
+    --text-secondary: #a1afbf;
+    --text-muted: #68798b;
+
+    --border: #293746;
+    --hover: #203342;
+
+    --font-heading: "Rajdhani", system-ui;
+    --font-body: "Inter", system-ui;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+}
+
+footer {
+    color: var(--text-muted);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+h1 {
+    color: var(--text);
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary);
+    :hover {
+        color: white;
+    }
+}
+
+button {
+    background-image: url(/static/img/button-lg.webp);
+    background-size: cover;
+    aspect-ratio: 365/64;
+    font-family: var(--font-body);
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+}
+
+.surface {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--s);
+}
+
+.glow {
+    box-shadow: 0 0 10px alpha(from var(--primary) / 0.6);
+}
+
+#feedback {
+    min-height: 50dvb;
+    width: 80dvi;
+}
+
+#left,
+#right {
+    width: 100%;
+    height: 100%;
+}
+
+#left {
+    background-color: var(--surface);
+    grid-template-rows: var(--xxl) 1fr var(--s);
+    a {
+        width: 90%;
+        text-fit: grow;
+        /*first time using it yay!*/
+        h1 {
+            color: var(--text-secondary);
+        }
+    }
+}
+
+#date {
+    color: var(--text-muted);
+}
+
+/*#dropdown {
+    width: 90%;
+}
+
+#dropdown_results {
+    max-height: 60dvb;
+    overflow-y: scroll;
+    scrollbar-color: transparent transparent;
+    place-self: start;
+    margin: var(--s);
+}
+
+.agent_select {
+    color: var(--text-muted);
+    cursor: pointer;
+    &:hover {
+        color: var(--text);
+    }
+}*/
+
+#answers {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    min-width: 80%;
+    gap: var(--xs);
+    > div {
+        display: grid;
+        grid-template-columns: subgrid;
+        grid-column: 1/-1;
+    }
+}
+
+#fake {
+    gap: var(--xxs);
+}
+
+#captions {
+    color: var(--text-secondary);
+    border-radius: var(--m);
+}
+
+row {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: 1/-1;
+    > div {
+        aspect-ratio: 1/1;
+        border: 2px solid var(--border);
+        border-radius: var(--xxs);
+    }
+    span {
+        text-align: center;
+    }
+    img {
+        aspect-ratio: 1/1;
+        width: var(--m);
+        object-fit: contain;
+    }
+}
+
+#result {
+    gap: var(--xs);
+    width: max-content;
+    height: max-content;
+    h2 {
+        font-family: "Audiowide";
+    }
+    .win {
+        color: var(--primary);
+    }
+    .loss {
+        color: var(--secondary);
+    }
+    button {
+        width: stretch;
+    }
+}
+
+[data-color="gray"] {
+    background-color: var(--bg);
+}
+[data-color="green"] {
+    background-color: #003d00;
+}
+[data-color="yellow"] {
+    background-color: #613100;
+}
+[data-color="red"] {
+    background-color: #3c0312;
+}
+
+sb-select {
+    width: 90%;
+    place-self: start center;
+    --sb-control-bg: var(--surface-raised);
+    --sb-control-border: var(--border);
+    --sb-control-border-hover: var(--primary);
+    --sb-control-text: var(--text);
+    --sb-control-placeholder: var(--text-muted);
+
+    --sb-text-2: var(--text-secondary);
+    --sb-text-muted: var(--text-muted);
+
+    --sb-brand: var(--primary);
+
+    --sb-surface-raised: var(--surface-raised);
+    --sb-surface-hover: var(--hover);
+    scrollbar-color: transparent transparent;
+}
