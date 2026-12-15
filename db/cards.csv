@@ -192,7 +192,7 @@
 191,Denizen of Flames,Agent,1,2,1,,Rare,Splintergleam,1,0d48cd06-1447-47b2-b384-192b812e091b
 192,Magnus Lavaborn,Immortalized Agent,1,3,1,,Rare,Splintergleam,1,1581fba9-bdb3-4db0-9a81-797092f13e9a
 193,Glittering Gladiator,Agent,1,1,3,,Common,Splintergleam,1,daa3755a-0f8c-4734-89fb-66e015d6bbba
-194,"""Scoot"" Sparkles",Immortalized Agent,1,1,3,Overpower,Common,Splintergleam,1,11b87b1a-860a-4f58-8a3d-9ba1e50d6bc0
+194,Scoot Sparkles,Immortalized Agent,1,1,3,Overpower,Common,Splintergleam,1,11b87b1a-860a-4f58-8a3d-9ba1e50d6bc0
 195,Persistent Squire,Agent,1,0,2,Confront,Common,Splintergleam,1,a47613fe-278b-4198-9525-9f49aeb27e8a
 196,Brant the Bloody,Immortalized Agent,1,1,3,Confront,Common,Splintergleam,1,1b7b7595-5af7-40a6-aac6-2d6e20716bb8
 197,Desperate Primordial,Agent,2,4,1,Overpower/Temporary,Common,Splintergleam,1,8cf37148-79bd-4e6e-b985-9ebc91eecdb7
@@ -210,7 +210,7 @@
 209,Bullseye Bounty Hunter,Agent,4,4,3,Cleave/Blitz,Rare,Splintergleam,1,493aaacb-7dee-468d-bcbc-5575f10d8f68
 210,Sareh  Rebel Strategist,Immortalized Agent,4,5,4,Cleave/Blitz,Rare,Splintergleam,1,985636a5-1ba5-4278-9020-f5fb30acaee6
 211,Toothy Pugilist,Agent,4,3,6,Confront,Common,Splintergleam,1,6cd320f2-c3ce-43b1-8640-cac3a4e9cbb4
-212,"""The Ripper""",Immortalized Agent,4,4,7,Overpower/Confront,Common,Splintergleam,1,c2c2548c-bc2b-4124-a0d2-fb216b9cc133
+212,The Ripper,Immortalized Agent,4,4,7,Overpower/Confront,Common,Splintergleam,1,c2c2548c-bc2b-4124-a0d2-fb216b9cc133
 213,Devoted Bloodletter,Agent,5,4,5,,Rare,Splintergleam,1,43558680-068c-4737-9aaf-4e35f77335d4
 214,Opener of the Way,Immortalized Agent,5,5,6,,Rare,Splintergleam,1,5d2b2820-d2e4-4827-951c-285ac68dca4b
 215,Red Reaper,Agent,5,3,5,Rejuvenate,Lost,Splintergleam,1,9641d8fe-5382-4ffa-8844-41d900f72ada
@@ -227,8 +227,8 @@
 226,Bathe in Flames,Action (Fast),2,0,0,,Common,Splintergleam,1,2db82c71-34b5-4dd7-8cfe-89f7fbd0b051
 227,Channel Vigor,Action (Immediate),2,0,0,,Common,Splintergleam,1,5c156bdb-c80d-47bb-85bb-45dda4910535
 228,Circle of Strife,Action (Fast),2,0,0,,Rare,Splintergleam,1,524cdce4-94b7-46ca-ae02-e669d7d9e62e
-229,Bloodlust,Action (Fast), Token,2,0,0,,Token,Splintergleam,1,89bbe1dc-425e-450b-b47b-d9b69ab21b28
-230,Fueled by Pain,Action (Fast), Token,2,0,0,,Token,Splintergleam,1,f60890da-a44d-4964-a0dd-c4bd45a5d995
+229,Bloodlust,Action (Fast),2,0,0,,Token,Splintergleam,1,89bbe1dc-425e-450b-b47b-d9b69ab21b28
+230,Fueled by Pain,Action (Fast),2,0,0,,Token,Splintergleam,1,f60890da-a44d-4964-a0dd-c4bd45a5d995
 231,Kintsu-Kai,Action (Slow),1,0,0,,Common,Splintergleam,1,85934ad5-7567-4322-a43e-c140163e83c1
 232,Paradox Cacophony,Action (Fast),3,0,0,,Rare,Splintergleam,1,9fbf277c-8e9f-40dc-9c7d-9903d53107cb
 233,Bloodbolt,Action (Fast),3,0,0,,Common,Splintergleam,1,f810be38-3f3a-4523-8aa1-6bdd4d9b37ce
@@ -250,7 +250,7 @@
 249,Temple Analyst,Agent,2,2,2,Blitz,Divergent,Phasetide,1,3b1687b9-e694-4b5b-a5f8-93020775b9ab
 250,Khaela the Savior,Immortalized Agent,2,3,3,Blitz,Divergent,Phasetide,1,a4e331f7-db4b-437f-80ce-15ca1a8f1855
 251,Heretic Whistleblower,Agent,3,2,4,,Rare,Phasetide,1,616a1287-d1cf-4b20-9a5a-95b31774e095
-252,By the Numbers,Action (Immediate), Token,2,0,0,,Token,Phasetide,1,2ff47472-fb3d-41d9-a081-998f90f121d3
+252,By the Numbers,Action (Immediate),2,0,0,,Token,Phasetide,1,2ff47472-fb3d-41d9-a081-998f90f121d3
 253,Harker  Metal Reporter,Immortalized Agent,3,3,5,,Rare,Phasetide,1,03ea66e2-4899-4070-9758-7771e2ab28c4
 254,Holy Cleaner,Agent,3,2,3,,Common,Phasetide,1,a4c9833a-01f3-47c1-bee9-59869781dd90
 255,Violet Inquisitioner,Immortalized Agent,3,3,4,,Common,Phasetide,1,772201c2-ce04-4c98-be68-cb64bc68ea2e
@@ -307,11 +307,11 @@
 342,P.O.G.O.,Immortalized Agent,1,1,2,,Divergent,Singularity,1,2fa24b52-f52e-4d6d-a4e2-74a062af70f9
 343,Frenzied Hemomancer,Agent,3,3,3,,Lost,Splintergleam,1,6a8dff91-5cb5-4dba-806a-69212300480a
 344,Driven the Scarlet Storm,Immortalized Agent,3,4,4,Fervor,Lost,Splintergleam,1,e5b16997-c9c9-4c20-9fd1-a249ef2ec2e9
-345,Blood Shard,Action (Immediate), Token,0,0,0,,Token,Splintergleam,1,18065465-12e3-4bca-ae90-95a33455f975
+345,Blood Shard,Action (Immediate),0,0,0,,Token,Splintergleam,1,18065465-12e3-4bca-ae90-95a33455f975
 346,Consommé Conspirator,Agent,3,2,4,,Lost,Phasetide,1,607b2781-3962-426c-9e92-f1e6042b7b4d
 347,Ta’kan the Tattle,Immortalized Agent,3,3,5,,Lost,Phasetide,1,d1e08536-0603-4292-bf71-420e0687346e
 348,Young Cindercoil,Agent,2,2,3,,Divergent,Splintergleam,1,86b447ff-4379-462c-b1d8-f6576e092a20
-349,"""Sizzy"" the Alpha",Immortalized Agent,2,2,4,Overpower,Divergent,Splintergleam,1,0050b04d-3b33-4e5c-b861-a03ffbfd45de
+349,Sizzy the Alpha,Immortalized Agent,2,2,4,Overpower,Divergent,Splintergleam,1,0050b04d-3b33-4e5c-b861-a03ffbfd45de
 350,Justified Means,Action (Fast),7,0,0,,Divergent,Sungrace,1,f5922dcd-b28a-4ebb-b763-8836f2a500dc
 351,Ghastly Rush,Action (Slow),6,0,0,,Lost,Silence,1,e4f1cf25-d4aa-4330-a26e-dfe9f8e9e78d
 352,Consumptive Shrubbery,Agent,1,0,3,,Divergent,Lifeblood,1,e0360270-b43f-4ef0-b542-e9534c6a135c
@@ -326,7 +326,7 @@
 361,Vaia  Stone Reader,Immortalized Agent,1,1,2,Evasive,Lost,Phasetide,1,81ee1a51-494a-4b45-8505-9e96b4def33e
 362,Ghostblade,Agent,2,3,1,Blitz,Divergent,Silence,1,1ca770be-c604-44f4-a1d8-28fdac833fe9
 363,Masa  Speaking Truth,Immortalized Agent,2,3,3,Blitz,Divergent,Silence,1,c8da6614-a98f-4477-8ee4-86338cd0717a
-368,Solar Flare,Action (Slow), Token,2,0,0,,Token,Sungrace,1,565b88f3-0b59-429a-9a6b-7fd323f30456
+368,Solar Flare,Action (Slow),2,0,0,,Token,Sungrace,1,565b88f3-0b59-429a-9a6b-7fd323f30456
 645,Goldfur Scientist,Agent,6,6,3,Overpower,Divergent,Lifeblood,1,217413ff-1790-4258-a234-c2a89734f138
 646,Jollywobble the Mad,Immortalized Agent,6,8,3,Overpower,Divergent,Lifeblood,1,44dc624f-1b18-4599-84aa-055b795f9af1
 647,Disdainful Lancer,Agent,3,2,3,Confront,Divergent,Sungrace,1,86c75777-39df-42fd-a0e8-4e32c6644f35
@@ -351,16 +351,16 @@
 328,Soup Patron,Agent,1,0,3,,Common,Phasetide,2,3dc15925-23c0-449d-952a-18b58aea19fd
 329,Otis  Belly o' Plenty,Immortalized Agent,1,0,4,,Common,Phasetide,2,de8eba58-37b1-4465-bcfe-98883b0b08e3
 332,Cease and Desist,Action (Slow),1,0,0,,Common,Phasetide,2,c696833c-8d52-48c8-89b9-a810f024c738
-364,Flux Fruit,Action (Slow), Token,0,0,0,,Token,Lifeblood,2,1ccae3c2-3f71-4685-9a48-c17dd3283c12
-365,Swoop,Action (Slow), Token,3,0,0,,Token,Lifeblood,2,e6a730e7-b34b-4fc5-8636-aa1df36ecbe6
+364,Flux Fruit,Action (Slow),0,0,0,,Token,Lifeblood,2,1ccae3c2-3f71-4685-9a48-c17dd3283c12
+365,Swoop,Action (Slow),3,0,0,,Token,Lifeblood,2,e6a730e7-b34b-4fc5-8636-aa1df36ecbe6
 366,Seven Eyes,Token,3,4,3,,Token,Lifeblood,2,2080cf03-f161-44de-b9db-9095eb37309f
-367,Helio Cell,Action (Immediate), Token,0,0,0,,Token,Sungrace,2,59800e47-85c5-4e18-b404-04e4c633781d
-368,Solar Flare,Action (Slow), Token,2,0,0,,Token,Sungrace,2,565b88f3-0b59-429a-9a6b-7fd323f30456
+367,Helio Cell,Action (Immediate),0,0,0,,Token,Sungrace,2,59800e47-85c5-4e18-b404-04e4c633781d
+368,Solar Flare,Action (Slow),2,0,0,,Token,Sungrace,2,565b88f3-0b59-429a-9a6b-7fd323f30456
 369,Corpse Fly,Token,1,1,1,,Token,Silence,2,80334cfc-368c-44ec-a090-93c66d658adc
 370,Risen Hand,Token,1,2,1,,Token,Silence,2,f7f925aa-5694-41ed-b61b-b56c97716e09
 371,Spirit Boar,Token,3,6,6,Confront,Token,Silence,2,fdfaa5b1-2119-4dc0-97ed-2030c5c49452
 372,Spirit Stork,Token,3,4,3,Evasive,Token,Silence,2,75d9e343-215f-42cf-8f1c-a343e110fb85
-373,Unstable Battery,Action (Immediate), Token,2,0,0,,Token,Singularity,2,3cca97c8-0623-4738-805a-8b9eb1132735
+373,Unstable Battery,Action (Immediate),2,0,0,,Token,Singularity,2,3cca97c8-0623-4738-805a-8b9eb1132735
 374,Leech,Action (Slow),2,0,0,,Common,Lifeblood,2,c2701b89-e94c-4416-8a3b-60bcc451b509
 375,Song of Battle,Action (Immediate),6,0,0,,Rare,Lifeblood,2,49df792c-c126-4d61-8138-941b16b99101
 376,Titanic Confrontation,Action (Slow),9,0,0,,Lost,Lifeblood,2,c1074f55-fc8b-451e-84f2-be664b864908
