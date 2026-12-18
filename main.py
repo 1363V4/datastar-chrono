@@ -102,4 +102,5 @@ async def guess(r):
     return rd.html(html)
 
 
-rd.run(reload=True)
+rd.run(sock="/run/legovh/chrono.sock")
+# rd.run(reload=True)

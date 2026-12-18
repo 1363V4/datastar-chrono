@@ -23,30 +23,35 @@ def game_over(guesses, correct):
 
 @alru_cache(maxsize=700)
 async def guesstimate(guess, correct):
-    value_colors = [(guess, "gray")]
+    value_colors = []
     guess = cards[guess]
     correct = cards[correct]
+
+    if guess == correct:
+        value_colors += [(guess.card_id, "green")]
+    else:
+        value_colors += [(guess.card_id, "yellow")]
 
     if guess.cost == correct.cost:
         value_colors += [(guess.cost, "green")]
     elif int(guess.cost) > int(correct.cost):
-        value_colors += [(f"{guess.cost} -", "yellow")]
+        value_colors += [(f"{guess.cost} ↓", "yellow")]
     else:
-        value_colors += [(f"{guess.cost} +", "yellow")]
+        value_colors += [(f"{guess.cost} ↑", "yellow")]
 
     if guess.strength == correct.strength:
         value_colors += [(guess.strength, "green")]
     elif int(guess.strength) > int(correct.strength):
-        value_colors += [(f"{guess.strength} -", "yellow")]
+        value_colors += [(f"{guess.strength} ↓", "yellow")]
     else:
-        value_colors += [(f"{guess.strength} +", "yellow")]
+        value_colors += [(f"{guess.strength} ↑", "yellow")]
 
     if guess.durability == correct.durability:
         value_colors += [(guess.durability, "green")]
     elif int(guess.durability) > int(correct.durability):
-        value_colors += [(f"{guess.durability} -", "yellow")]
+        value_colors += [(f"{guess.durability} ↓", "yellow")]
     else:
-        value_colors += [(f"{guess.durability} +", "yellow")]
+        value_colors += [(f"{guess.durability} ↑", "yellow")]
 
     if guess.rarity == correct.rarity:
         value_colors += [(guess.rarity, "green")]
@@ -61,7 +66,9 @@ async def guesstimate(guess, correct):
     else:
         value_colors += [(f"{keywords}", "red")]
 
-    syndicate_img = f"<img src='/static/img/syndicates/{guess.syndicate}.png' />"
+    syndicate_img = (
+        f"<img src='/static/img/syndicates/{guess.syndicate.lower()}.png' />"
+    )
     if guess.syndicate == correct.syndicate:
         value_colors += [(syndicate_img, "green")]
     else:

@@ -65,8 +65,8 @@
 64,Malark the Silver Wave,Immortalized Agent,3,4,1,Blitz,Rare,Sungrace,1,463815dd-4058-41a9-9ee5-5e743aad5fb3
 65,Debris Collector,Agent,4,1,1,,Rare,Sungrace,1,01d9edf1-7573-4202-bb6e-1f5e3bd8f755
 66,Living Comet,Immortalized Agent,4,1,1,Overpower,Rare,Sungrace,1,e07a396c-487c-4674-ac94-93ab51895936
-67,Starfueled Medics,Agent,4,2,3,,Rare,Sungrace,1,683d5984-e946-414b-a369-6ccfe3707c21
-68,Doctor Mirthram Remora,Immortalized Agent,4,3,4,,Rare,Sungrace,1,53254780-1390-4df1-8107-95c2a8055c4c
+67,Starfueled Medics,Agent,5,2,3,,Rare,Sungrace,1,683d5984-e946-414b-a369-6ccfe3707c21
+68,Doctor Mirthram Remora,Immortalized Agent,5,3,4,,Rare,Sungrace,1,53254780-1390-4df1-8107-95c2a8055c4c
 69,Containment Breach,Agent,4,2,5,,Divergent,Sungrace,1,cb1ad863-29c8-4017-b6d4-e775a3e61d03
 70,Penitent Star,Immortalized Agent,4,3,6,Evasive,Divergent,Sungrace,1,e901ae5d-6d5c-463d-b195-99a7605cbc1a
 71,Lightsteel Engineer,Agent,4,2,3,,Lost,Sungrace,1,56a86766-2a32-4115-b79a-c40879845d52
@@ -144,8 +144,8 @@
 143,Spirit's Lament,Action (Slow),11,0,0,,Lost,Silence,1,a0b155be-330b-47a3-a92b-0a94f8713741
 144,Efficient Scrapbot,Agent,1,2,1,,Common,Singularity,1,84d2f282-9e89-4572-8f6f-0be562c67384
 145,E-Law Boot Shepherd,Immortalized Agent,1,2,2,,Common,Singularity,1,c474f2d0-52b7-4cad-a4b6-620c7c0e433f
-146,Awakened Security System,Agent,3,2,3,,Divergent,Singularity,1,acc020ee-c345-4d2d-bb9b-4279ce4e57f6
-147,Wom Sweet Wom,Immortalized Agent,3,2,3,,Divergent,Singularity,1,238b963c-a555-4ab4-a4a7-ae1ab3659c7b
+146,Awakened Security System,Agent,3,3,3,,Divergent,Singularity,1,acc020ee-c345-4d2d-bb9b-4279ce4e57f6
+147,Wom Sweet Wom,Immortalized Agent,3,3,3,,Divergent,Singularity,1,238b963c-a555-4ab4-a4a7-ae1ab3659c7b
 148,Enhanced Retriever,Agent,2,2,1,,Rare,Singularity,1,158b5310-e1ec-43bb-8835-97f5f18b3447
 149,B.O.O.F.,Immortalized Agent,2,3,2,,Rare,Singularity,1,113afe9e-8ce5-4044-bece-1f55460e054f
 150,Fractal Phantasm,Agent,2,2,1,Temporary,Lost,Singularity,1,84ee8e4c-b4c1-47ee-b445-7fc397ab11c0
@@ -262,8 +262,8 @@
 261,Alina the Overflowing Cup,Immortalized Agent,4,3,5,,Rare,Phasetide,1,3eb76a5a-3fa7-41cc-b4b8-042fd9ebee90
 262,Nonlethal Special Forces,Agent,4,3,3,Blitz,Divergent,Phasetide,1,e5fe4093-f9f7-43f0-a847-b8881d37e10f
 263,The 'Stache,Immortalized Agent,4,4,4,Blitz,Divergent,Phasetide,1,01164af4-82ec-4c98-96a8-94716456eeb9
-264,Bareknuckle Inquisitor,Agent,5,3,8,Siphon/Confront,Divergent,Phasetide,1,77bc264d-3cf7-4b8c-b35b-4135da187d59
-265,Da'Kad Heretic Crusher,Immortalized Agent,5,4,9,Siphon/Confront,Divergent,Phasetide,1,aecbb834-d163-44c3-98cd-df5fe1b9abe9
+264,Bareknuckle Inquisitor,Agent,5,3,7,Siphon/Confront,Divergent,Phasetide,1,77bc264d-3cf7-4b8c-b35b-4135da187d59
+265,Da'Kad Heretic Crusher,Immortalized Agent,5,4,8,Siphon/Confront,Divergent,Phasetide,1,aecbb834-d163-44c3-98cd-df5fe1b9abe9
 266,Divergence Assassin,Agent,6,6,3,Blitz,Lost,Phasetide,1,ed8e6231-19fe-4e60-8a12-11da8725e3dd
 267,Masa Time-Lost,Immortalized Agent,2,7,4,Blitz,Lost,Phasetide,1,37f60677-ea64-4575-a686-908bc2d238ee
 268,Slow Convert,Agent,5,2,1,,Divergent,Phasetide,1,dd38f486-0738-4f3b-af48-58c44fc251bd
@@ -310,16 +310,16 @@
 345,Blood Shard,Action (Immediate),0,0,0,,Token,Splintergleam,1,18065465-12e3-4bca-ae90-95a33455f975
 346,Consommé Conspirator,Agent,3,2,4,,Lost,Phasetide,1,607b2781-3962-426c-9e92-f1e6042b7b4d
 347,Ta’kan the Tattle,Immortalized Agent,3,3,5,,Lost,Phasetide,1,d1e08536-0603-4292-bf71-420e0687346e
-348,Young Cindercoil,Agent,2,2,3,,Divergent,Splintergleam,1,86b447ff-4379-462c-b1d8-f6576e092a20
+348,Young Cindercoil,Agent,2,1,3,,Divergent,Splintergleam,1,86b447ff-4379-462c-b1d8-f6576e092a20
 349,Sizzy the Alpha,Immortalized Agent,2,2,4,Overpower,Divergent,Splintergleam,1,0050b04d-3b33-4e5c-b861-a03ffbfd45de
 350,Justified Means,Action (Fast),7,0,0,,Divergent,Sungrace,1,f5922dcd-b28a-4ebb-b763-8836f2a500dc
-351,Ghastly Rush,Action (Slow),6,0,0,,Lost,Silence,1,e4f1cf25-d4aa-4330-a26e-dfe9f8e9e78d
-352,Consumptive Shrubbery,Agent,1,0,3,,Divergent,Lifeblood,1,e0360270-b43f-4ef0-b542-e9534c6a135c
-353,Harold Hungry Hedge,Immortalized Agent,1,0,4,,Divergent,Lifeblood,1,0f7cdb52-45b0-463b-872a-d293cdc15ffa
+351,Ghastly Rush,Action (Slow),7,0,0,,Lost,Silence,1,e4f1cf25-d4aa-4330-a26e-dfe9f8e9e78d
+352,Consumptive Shrubbery,Agent,1,0,2,,Divergent,Lifeblood,1,e0360270-b43f-4ef0-b542-e9534c6a135c
+353,Harold Hungry Hedge,Immortalized Agent,1,0,3,,Divergent,Lifeblood,1,0f7cdb52-45b0-463b-872a-d293cdc15ffa
 354,Fuzzy Snoozer,Agent,2,2,1,,Lost,Sungrace,1,e15167be-7371-4133-b729-95aa171e07c4
 355,Dawn With Nine Lives,Immortalized Agent,2,2,1,Evasive,Lost,Sungrace,1,c7a02d08-6bf3-4180-a1a2-4136905c0dba
-356,Refriginator,Agent,3,2,3,,Divergent,Singularity,1,db55bb77-0847-444e-aa1b-d249e36aea02
-357,Cryogenius,Immortalized Agent,3,3,4,,Divergent,Singularity,1,36f2790b-f498-4f32-b125-2ccbd749a384
+356,Refriginator,Agent,5,3,5,,Divergent,Singularity,1,db55bb77-0847-444e-aa1b-d249e36aea02
+357,Cryogenius,Immortalized Agent,5,3,5,,Divergent,Singularity,1,36f2790b-f498-4f32-b125-2ccbd749a384
 358,Kintsu Collector,Agent,3,1,5,Fervor,Lost,Splintergleam,1,4b05fb04-55c5-438d-b927-320880f6e27b
 359,Alina Agonizing End,Immortalized Agent,3,1,6,Fervor,Lost,Splintergleam,1,2e5bf16a-5537-4532-a3cf-d8fbfe154785
 360,Agent of Stability,Agent,1,1,1,Evasive,Lost,Phasetide,1,1622aa87-c2b7-4ae7-a24c-5161895ded60
@@ -335,19 +335,19 @@
 650,Great Escape,Action (Immediate),2,0,0,,Divergent,Singularity,1,41789a9b-7073-4dc8-842c-4e1278f5d799
 651,Choir Recruiter,Agent,4,3,3,,Lost,Phasetide,1,4d3e02c6-a5a9-4d76-9552-96ed6e536872
 652,Paradox Pontiff,Immortalized Agent,4,3,3,,Lost,Phasetide,1,ac637cd2-993a-4ddd-a562-208412a9a557
-653,Wandering Lavaflow,Agent,20,8,8,,Lost,Splintergleam,1,9749f580-e2b9-4d78-8c1a-f468ebae7b04
-654,Titan of Veraki,Immortalized Agent,20,8,8,,Lost,Splintergleam,1,9260be98-a8c5-4f0d-91f6-402499ebaa0e
+653,Wandering Lavaflow,Agent,10,8,8,,Lost,Splintergleam,1,9749f580-e2b9-4d78-8c1a-f468ebae7b04
+654,Titan of Veraki,Immortalized Agent,10,8,8,,Lost,Splintergleam,1,9260be98-a8c5-4f0d-91f6-402499ebaa0e
 294,Forge Tinkerer,Agent,1,1,1,,Divergent,Sungrace,2,3c535877-964b-472c-a5f0-f01be03a0850
 295,Boia the Fluxforger,Immortalized Agent,1,2,2,,Divergent,Sungrace,2,1d64aefa-3922-42dc-9e29-ac355114f480
 298,Quickdraw,Action (Immediate),2,0,0,,Common,Sungrace,2,4a962ec3-611f-414b-9bc8-b350861d2cef
 299,Toast,Action (Fast),3,0,0,,Common,Sungrace,2,42fe4454-85a2-4dd1-83ac-aaca0525bc2f
 300,Six Shooter,Action (Fast),6,0,0,,Rare,Sungrace,2,93b42cd8-7c99-4f93-ad01-7220fe651326
 305,Fallen Warmonger,Agent,5,5,5,,Common,Silence,2,2b2be7bf-e8f4-408a-80f6-c7ae1e2bace2
-306,Corvus Khan the Unforgiven,Immortalized Agent,5,6,6,Overpower,Common,Silence,2,ca52cc67-eaa5-4d73-bee1-0147a4bba2fe
+306,Corvus Khan the Unforgiven,Immortalized Agent,5,5,5,Overpower,Common,Silence,2,ca52cc67-eaa5-4d73-bee1-0147a4bba2fe
 307,Broken Fossil,Action (Slow),9,0,0,,Divergent,Silence,2,4e1a6655-0963-4cc9-a30f-519a2cce14b9
 308,Spirit Rex,Token,5,8,7,Cleave/Overpower,Token,Silence,2,0ea4f1f0-8e58-4abb-b872-b0109c03d0a5
 314,Chief Justice,Agent,6,4,5,,Lost,Singularity,2,98157cc2-abb9-4af8-a1d4-b2ef40d35085
-315,C.L.E.O Her Word,Immortalized Agent,6,4,5,,Lost,Singularity,2,e00fb83e-fefc-4839-aed6-2cd35e548d75
+315,C.L.E.O Her Word,Immortalized Agent,6,5,6,,Lost,Singularity,2,e00fb83e-fefc-4839-aed6-2cd35e548d75
 328,Soup Patron,Agent,1,0,3,,Common,Phasetide,2,3dc15925-23c0-449d-952a-18b58aea19fd
 329,Otis Belly o' Plenty,Immortalized Agent,1,0,4,,Common,Phasetide,2,de8eba58-37b1-4465-bcfe-98883b0b08e3
 332,Cease and Desist,Action (Slow),1,0,0,,Common,Phasetide,2,c696833c-8d52-48c8-89b9-a810f024c738
@@ -376,7 +376,7 @@
 386,Fluxburst,Action (Immediate),5,0,0,,Common,Sungrace,2,d5c20cec-3671-4763-898d-31b257b6b499
 387,Ignition Burn,Action (Immediate),5,0,0,,Rare,Sungrace,2,41cf5ed7-527c-4eb9-9664-3c1f9fbd350a
 388,Failed Experiment,Action (Slow),5,0,0,,Common,Sungrace,2,e82b019f-2687-46c8-8c12-22ba6780e2f4
-389,Lightsteel Casing,Action (Immediate),2,0,0,,Common,Sungrace,2,a9e7182c-21ad-44ef-a480-cd36aec6aaf3
+389,Lightsteel Casing,Action (Immediate),1,0,0,,Common,Sungrace,2,a9e7182c-21ad-44ef-a480-cd36aec6aaf3
 390,Direct Orders,Action (Immediate),2,0,0,,Common,Sungrace,2,322a3066-1576-42c3-a083-d60a815ff307
 391,Planetary Tithe,Action (Slow),4,0,0,,Divergent,Sungrace,2,5b3d507b-9d0c-4284-8cf4-d22043a3b879
 392,Spectral Seance,Action (Slow),0,0,0,,Common,Silence,2,e801e8c2-5122-4381-8085-61c7bcea546c
@@ -390,7 +390,7 @@
 400,Shae'fan's Tale,Action (Fast),5,0,0,,Common,Silence,2,1330a6fa-d1ef-4361-b333-bea36c4608b6
 401,Lost in the Woods,Action (Slow),3,0,0,,Common,Silence,2,ea54348c-13c3-420b-bfcb-ef26813b9b9c
 402,Bad Dream,Action (Slow),3,0,0,,Common,Silence,2,d575b932-8f80-4d38-b0d0-9c03bef75517
-403,Change of Heart,Action (Slow),3,0,0,,Divergent,Silence,2,1b56881c-afff-4958-8e28-7e4c09ecf44f
+403,Change of Heart,Action (Slow),2,0,0,,Divergent,Silence,2,1b56881c-afff-4958-8e28-7e4c09ecf44f
 404,Peaceful Study,Action (Immediate),3,0,0,,Rare,Silence,2,58891f80-db76-4320-94ea-f5baa83bf2fd
 405,Wicked Chains,Action (Immediate),2,0,0,,Divergent,Silence,2,14d66b6d-bf8a-4322-8ce3-b21f4674421b
 406,Soul Transfer,Action (Fast),3,0,0,,Common,Silence,2,7acbae39-d8f8-4a66-96ba-d26c694316cb
@@ -428,7 +428,7 @@
 438,Flagellation,Action (Fast),4,0,0,,Rare,Phasetide,2,b7b911f6-2f52-4f05-b281-6e9c547effb9
 439,Meditation,Action (Slow),1,0,0,,Common,Phasetide,2,ad356d43-98e3-45ea-a81a-cf18fb9d9404
 440,Choir's Call,Action (Immediate),3,0,0,,Common,Phasetide,2,fea0b774-05b5-4b66-b5b3-1bfe503c314e
-441,Scattered Pages,Action (Immediate),7,0,0,,Lost,Phasetide,2,fb213d49-da22-406f-be1a-6b938d22df3b
+441,Scattered Pages,Action (Immediate),6,0,0,,Lost,Phasetide,2,fb213d49-da22-406f-be1a-6b938d22df3b
 442,On Sparkling Wings,Action (Immediate),4,0,0,,Rare,Phasetide,2,52a9fc92-cfbd-4ef2-96cc-7948a49cdbb8
 443,Hammer on the Chains,Action (Fast),2,0,0,,Common,Phasetide,2,66c3ad6a-d7d2-4399-8c48-015b783328e8
 444,Revolution,Action (Slow),8,0,0,,Divergent,Phasetide,2,e423e156-4d59-434e-ae45-d21028d88be9
@@ -438,11 +438,11 @@
 448,Hungry Eyes,Action (Slow),3,0,0,,Rare,Lifeblood,2,785c3172-4ac8-4fa5-8e75-dd445d3a20af
 449,Uninhibited Troodon,Agent,1,3,1,Overpower/Confront,Common,Lifeblood,2,e182f874-692e-4cf0-8c23-d752f3837a91
 450,Mongo Who Chomps,Immortalized Agent,1,4,2,Overpower/Confront,Common,Lifeblood,2,0a2599d6-b6da-4d68-811e-f147bc2e514f
-451,Hatchling,Agent,2,1,1,,Common,Lifeblood,2,d13b30b0-cfc9-4563-8ea2-43504537ddc0
+451,Hatchling,Agent,2,1,2,,Common,Lifeblood,2,d13b30b0-cfc9-4563-8ea2-43504537ddc0
 452,Swannie the Stork,Immortalized Agent,2,2,2,Evasive,Common,Lifeblood,2,344ce13d-a4ec-41db-8849-419ac147e221
 453,Youngling Guide,Agent,4,2,1,,Rare,Lifeblood,2,44f6b9dc-d9bd-4c96-9963-9075238d0980
 454,Rhea the Seedkeeper,Immortalized Agent,4,3,2,,Rare,Lifeblood,2,935f6537-f673-451d-94ec-399a6438231f
-455,Fuzzy Prowler,Agent,3,2,1,Evasive,Common,Lifeblood,2,cba3b90b-7718-4eb3-af0c-3633cf5b3699
+455,Fuzzy Prowler,Agent,3,2,2,Evasive,Common,Lifeblood,2,cba3b90b-7718-4eb3-af0c-3633cf5b3699
 456,Shadow the Unseen,Immortalized Agent,3,3,2,Evasive,Common,Lifeblood,2,7d7c5b65-b210-446e-a351-adc6bb9bdbeb
 457,Nurturing Bramblebuck,Agent,6,4,4,,Common,Lifeblood,2,a4bf6f0c-c6cf-4917-8bbf-a82b6e99f1b9
 458,Elaphos the Guardian,Immortalized Agent,6,4,4,,Common,Lifeblood,2,c82f444a-916b-4248-8da2-f8bdf4b9cfd8
@@ -457,25 +457,25 @@
 467,Leeflo Mentor,Agent,2,3,2,,Rare,Lifeblood,2,83552baf-0533-447f-848d-2545b2902949
 468,Horus the Wise,Immortalized Agent,2,3,2,,Rare,Lifeblood,2,96373aec-f9f7-4843-80fb-51aec0ac94fc
 469,Sproutsitter,Agent,1,1,2,,Divergent,Lifeblood,2,7dab257d-c80a-4c6d-a5ed-8ad4ee9ccdcb
-470,Mama Grawrark,Immortalized Agent,1,1,2,Confront,Divergent,Lifeblood,2,588fea72-44f5-46e8-ae6f-2fbfc7c5e178
+470,Mama Grawrark,Immortalized Agent,1,2,2,Confront,Divergent,Lifeblood,2,588fea72-44f5-46e8-ae6f-2fbfc7c5e178
 471,Large Loon,Agent,3,3,3,,Lost,Lifeblood,2,6ba48404-1067-4f2e-964d-49fad1505f8d
 472,Gavii the Roc,Immortalized Agent,3,4,4,,Lost,Lifeblood,2,cbb884d1-6255-447c-b5f5-a6c1b145933b
 473,Ancient Advisor,Agent,9,6,6,,Rare,Lifeblood,2,0fc2103f-ff0d-4a99-ab2d-7d31b4460a6c
 474,Vale Uprooted,Immortalized Agent,9,7,7,,Rare,Lifeblood,2,d030e660-ef0e-4e10-9dfa-a12841236164
-475,Clawed Terror,Agent,7,6,4,,Divergent,Lifeblood,2,2640a3f8-8d1b-44f9-a96a-1ce27e39d443
-476,Onyx the Baron,Immortalized Agent,7,7,5,,Divergent,Lifeblood,2,5cd43992-dcb5-4611-826b-3cf1b1461c36
+475,Clawed Terror,Agent,7,6,5,,Divergent,Lifeblood,2,2640a3f8-8d1b-44f9-a96a-1ce27e39d443
+476,Onyx the Baron,Immortalized Agent,7,7,6,,Divergent,Lifeblood,2,5cd43992-dcb5-4611-826b-3cf1b1461c36
 477,Blackwater Tyrant,Agent,7,7,7,,Rare,Lifeblood,2,7a37bcc7-64ca-4ade-b7dc-3e64a81d39ab
 478,Spino the Tide Reaver,Immortalized Agent,7,8,8,,Rare,Lifeblood,2,161eebe0-2b09-455d-bebd-334c57d88c6a
 479,Vector Projector,Agent,2,2,2,Blitz,Common,Sungrace,2,85a2b735-7ec0-403f-94ac-f0c060aa0ef4
-480,Stella the Shockwave,Immortalized Agent,2,2,2,Blitz,Common,Sungrace,2,da98fa1a-7a28-489b-ba28-daa141d97ec9
+480,Stella the Shockwave,Immortalized Agent,2,2,3,Blitz,Common,Sungrace,2,da98fa1a-7a28-489b-ba28-daa141d97ec9
 481,Transport Crew,Agent,3,3,3,,Divergent,Sungrace,2,8259502f-50d7-4350-bd63-ccb7f5373363
 482,Kurian the Escort,Immortalized Agent,3,3,3,Overpower,Divergent,Sungrace,2,2f16f583-18fa-4d85-b67a-6e1817a53231
 483,Star Chart Navigator,Agent,3,3,3,,Rare,Sungrace,2,631149eb-3cce-4228-ae78-1e91f10543eb
 484,Vigo Junior Lieutenant,Immortalized Agent,3,3,3,,Rare,Sungrace,2,c663c074-ca4e-4185-b36f-5016629fdbb5
 485,Hibernating Fluxform,Agent,4,3,3,,Rare,Sungrace,2,47127778-df1a-4e3e-83aa-b3d2c7e0ea28
 486,The Huntsman,Immortalized Agent,4,5,5,Evasive,Rare,Sungrace,2,1f27ce88-7c0c-4e30-a19d-25d88a8ecf41
-487,Lightforged Battalion,Agent,4,4,4,,Common,Sungrace,2,8b32f175-c1a0-4876-b8db-62220b3b8252
-488,Bronk the Bulwark,Immortalized Agent,4,5,5,,Common,Sungrace,2,066409c4-919e-4036-833b-8ebe5e839595
+487,Lightforged Battalion,Agent,4,5,4,,Common,Sungrace,2,8b32f175-c1a0-4876-b8db-62220b3b8252
+488,Bronk the Bulwark,Immortalized Agent,4,6,5,,Common,Sungrace,2,066409c4-919e-4036-833b-8ebe5e839595
 489,Orbital Drop Trooper,Agent,4,4,4,Overpower,Common,Sungrace,2,eeeeaf10-9fe4-4462-b4e0-0c1522624c45
 490,Captain Ringo,Immortalized Agent,4,5,5,Overpower,Common,Sungrace,2,453d3491-1149-43ab-9494-558f7a8aa67f
 491,Cargo Overseer,Agent,5,5,4,Confront,Lost,Sungrace,2,53756810-048d-4862-873d-acb6bdd4a461
@@ -506,8 +506,8 @@
 516,Bronk the Ridden,Immortalized Agent,3,3,4,,Common,Silence,2,bfc698b6-62a7-42d5-9ae9-b7e9b8cce770
 517,Devoted Cultist,Agent,5,3,3,,Lost,Silence,2,51c11d0f-0d69-4520-8470-3a778c4f7bcf
 518,Horus the Worshipper,Immortalized Agent,5,4,4,,Lost,Silence,2,d21e0325-a88b-4275-806c-e55e15a41446
-519,Cult Saboteur,Agent,2,2,3,,Rare,Silence,2,10df748c-8729-44b7-8351-7c7a02f87212
-520,Nico the Graverobber,Immortalized Agent,2,2,3,,Rare,Silence,2,78e6706e-fff1-47de-a01c-63b8c5428221
+519,Cult Saboteur,Agent,2,2,2,,Rare,Silence,2,10df748c-8729-44b7-8351-7c7a02f87212
+520,Nico the Graverobber,Immortalized Agent,2,2,2,,Rare,Silence,2,78e6706e-fff1-47de-a01c-63b8c5428221
 521,Graveyard Gatekeeper,Agent,2,3,2,,Rare,Silence,2,82f379b3-30e2-4b6a-8ee1-89fb06e22581
 522,Dana the Lookout,Immortalized Agent,2,3,2,,Rare,Silence,2,0cf2c161-7b01-4771-812f-541ecd3076e6
 523,Existential Escapee,Agent,3,1,3,,Rare,Silence,2,6bcefc42-e73f-41a9-9191-02ac73e374f4
@@ -548,8 +548,8 @@
 558,Detective Cogsworth,Immortalized Agent,2,3,2,,Rare,Singularity,2,5476aacb-013e-4296-b1a1-513d84dd7401
 559,Squeaky Scrubber,Agent,3,0,3,Blitz,Common,Singularity,2,5e274990-6329-4253-a589-1a02c1539369
 560,W.A.S.H.,Immortalized Agent,3,0,4,Blitz,Common,Singularity,2,292e21ea-d6a9-45a0-9f1f-81c77992e9de
-561,Beacon Bot,Agent,3,2,3,,Divergent,Singularity,2,b2068247-d489-4f5f-82d2-86743d2a7837
-562,Sonar Captain,Immortalized Agent,3,3,4,,Divergent,Singularity,2,bd11b275-6085-42f5-a8b4-4da6d0567f84
+561,Beacon Bot,Agent,3,3,3,,Divergent,Singularity,2,b2068247-d489-4f5f-82d2-86743d2a7837
+562,Sonar Captain,Immortalized Agent,3,4,4,,Divergent,Singularity,2,bd11b275-6085-42f5-a8b4-4da6d0567f84
 563,Plundering Mercenary,Agent,1,2,1,,Common,Splintergleam,2,12331f85-f2f2-4315-a762-ca4f31c3a9c6
 564,Cuno the Despoiler,Immortalized Agent,1,3,2,,Common,Splintergleam,2,35fecac7-5b17-42bf-a664-a4707460f70a
 565,Shiny Scout,Agent,1,2,2,,Common,Splintergleam,2,b6980f8b-c5a1-4016-9f5d-5b8c8bd3bb30
@@ -558,12 +558,12 @@
 568,Bronk the Bruiser,Immortalized Agent,2,4,3,Overpower,Rare,Splintergleam,2,96d1802d-6206-482f-a5d1-103e27a136f3
 569,Smoldering Loner,Agent,3,4,2,Overpower,Common,Splintergleam,2,d74d2d20-1569-497a-9bcf-412e3bf494ca
 570,Lucius Flameseeker,Immortalized Agent,3,5,3,Overpower,Common,Splintergleam,2,37042fa7-b4a5-4450-959c-9c02d166cacd
-571,Ember Tender,Agent,4,1,4,,Divergent,Splintergleam,2,2bb21108-ef9c-4789-b9be-d9e98557cfa2
-572,Arra Ancestor's Warmth,Immortalized Agent,4,2,5,,Divergent,Splintergleam,2,dfd723aa-6be9-492b-a39a-3c0d7e91fb70
+571,Ember Tender,Agent,3,1,3,,Divergent,Splintergleam,2,2bb21108-ef9c-4789-b9be-d9e98557cfa2
+572,Arra Ancestor's Warmth,Immortalized Agent,3,2,4,,Divergent,Splintergleam,2,dfd723aa-6be9-492b-a39a-3c0d7e91fb70
 573,Lava Hoarder,Agent,3,3,4,,Divergent,Splintergleam,2,6df7da08-aa12-4c2e-abc5-5a9c3b0c26d6
 574,Tiranti the River,Immortalized Agent,3,3,4,Fervor,Divergent,Splintergleam,2,ef709d3b-78a0-4e1a-8cdb-013b59f4495f
 575,Auravar Knight,Agent,6,5,5,,Lost,Splintergleam,2,be50e4ab-6a81-40c8-b487-b0c72e73d3b5
-576,Commander Daemon,Immortalized Agent,6,5,5,,Lost,Splintergleam,2,24075c61-928b-4773-bf02-4889619823e3
+576,Commander Daemon,Immortalized Agent,6,6,6,,Lost,Splintergleam,2,24075c61-928b-4773-bf02-4889619823e3
 577,Siege Beast,Agent,8,7,5,,Lost,Splintergleam,2,cea60f85-9598-4254-8de4-ecc09663dd8c
 578,Barken Warlord's Might,Immortalized Agent,8,7,5,Overpower,Lost,Splintergleam,2,97297b6d-e0d1-40df-98c7-7101aaea3246
 579,Frontline Grenadier,Agent,4,4,2,Overpower,Common,Splintergleam,2,0354de55-5d55-4e01-b992-aa35425fb470
@@ -582,10 +582,10 @@
 592,Nate the Cutter,Immortalized Agent,4,4,3,,Rare,Splintergleam,2,6ad06c41-c8d4-4dd8-96fc-bd5adc1ae507
 593,Lavaborn Warforger,Agent,3,3,3,,Rare,Splintergleam,2,efc5fe00-0b0c-4330-9c11-921b58090f82
 594,Polymus the Leader,Immortalized Agent,3,3,3,,Rare,Splintergleam,2,fbcf342b-d242-482a-a4b9-60e79bd22cba
-595,Kintsu Scavenger,Agent,1,1,2,,Rare,Splintergleam,2,9a59718d-e05d-4b2d-a781-930d24586b46
-596,Bolas the Smuggler,Immortalized Agent,1,1,2,,Rare,Splintergleam,2,4791aeba-ff34-4eec-9c84-2c7f8eb1f2d2
-599,Acolyte of the Wings,Agent,3,2,3,,Divergent,Phasetide,2,b3fdf444-3846-44e7-8f55-7c1a6dee33c6
-600,Hiera the Confirmer,Immortalized Agent,3,2,3,,Divergent,Phasetide,2,ef30f926-c8f9-4ce1-9402-5c3b7d4fcf6b
+595,Kintsu Scavenger,Agent,2,1,2,,Rare,Splintergleam,2,9a59718d-e05d-4b2d-a781-930d24586b46
+596,Bolas the Smuggler,Immortalized Agent,2,1,2,,Rare,Splintergleam,2,4791aeba-ff34-4eec-9c84-2c7f8eb1f2d2
+599,Acolyte of the Wings,Agent,3,2,4,,Divergent,Phasetide,2,b3fdf444-3846-44e7-8f55-7c1a6dee33c6
+600,Hiera the Confirmer,Immortalized Agent,3,2,4,,Divergent,Phasetide,2,ef30f926-c8f9-4ce1-9402-5c3b7d4fcf6b
 601,Finality Cultist,Agent,6,4,4,,Lost,Phasetide,2,efffccaa-e87e-41ce-be0a-a1ccacae5d5c
 602,Lu'rik Gold-Tongued,Immortalized Agent,6,4,4,,Lost,Phasetide,2,95d656a7-12f2-436e-98e3-df121220e21c
 603,Champion of Empathy,Agent,4,3,6,,Rare,Phasetide,2,2ae88a3e-097a-4d80-bf8d-a9aa95689ce3
@@ -598,7 +598,7 @@
 610,Amaro the Remover,Immortalized Agent,3,2,2,Evasive,Rare,Phasetide,2,e7a17f44-9d70-4e91-be3b-101c2a33bec0
 611,Street Urchin,Agent,1,2,2,,Common,Phasetide,2,607b52d5-931d-4360-b5b3-a5e69a6f5d5a
 612,Maranthe Street Boss,Immortalized Agent,1,2,2,,Common,Phasetide,2,c1eb2874-9361-439b-80aa-c16245c409ac
-613,Town Crier,Agent,1,1,1,,Divergent,Phasetide,2,2f050a53-c16d-4f85-8c9f-26ec18540002
+613,Town Crier,Agent,1,1,2,,Divergent,Phasetide,2,2f050a53-c16d-4f85-8c9f-26ec18540002
 614,Koion the Clear Path,Immortalized Agent,1,2,2,,Divergent,Phasetide,2,96b44bd1-4cd3-4196-b60b-7be06f6f6621
 615,Chained Heretic,Agent,10,4,4,,Lost,Phasetide,2,810d85d8-717d-43d6-b9a0-7bcff731fa65
 616,Wilfred the Believer,Immortalized Agent,8,4,4,,Lost,Phasetide,2,313575e1-b9ee-4c2a-891d-d79e750304be
@@ -608,8 +608,8 @@
 620,Garret Pod Keeper,Immortalized Agent,2,1,4,,Common,Phasetide,2,a04ed083-fa33-4c06-99ec-60305663fbf2
 623,Crusade Commander,Agent,9,5,5,,Divergent,Phasetide,2,765bc7a3-4a59-41b4-941c-54f2d9690323
 624,Tyar Who Decides,Immortalized Agent,9,5,5,,Divergent,Phasetide,2,bda88b8b-3373-46a4-8b93-b78957f79e91
-625,Secundus Archer,Agent,3,3,2,,Divergent,Phasetide,2,919e4f0f-c458-42e4-8a64-c38d33f117b6
-626,Zerik True-Shot,Immortalized Agent,3,3,2,,Divergent,Phasetide,2,434e4218-3a76-4dd1-81d9-50097096d0d8
+625,Secundus Archer,Agent,3,4,2,,Divergent,Phasetide,2,919e4f0f-c458-42e4-8a64-c38d33f117b6
+626,Zerik True-Shot,Immortalized Agent,3,4,2,,Divergent,Phasetide,2,434e4218-3a76-4dd1-81d9-50097096d0d8
 629,Persistent Missionary,Agent,4,4,8,Confront,Common,Phasetide,2,d9788046-3078-4e6a-9a79-adfebbdfde20
 630,Crast the Certain,Immortalized Agent,4,4,8,Confront,Common,Phasetide,2,6e2eba32-5a6e-4e91-bfc0-ea8114e171e8
 631,Secunda Surveyor,Agent,6,3,6,,Rare,Phasetide,2,a3f535e8-26ae-4ef8-91e7-511c1da71f6a
@@ -630,8 +630,8 @@
 657,Tomas of the Wolfkin,Immortalized Agent,4,6,4,Blitz,Lost,Lifeblood,2,617d89b1-5852-4b20-baa2-9c425849e5c5
 658,Zoic Shaman,Agent,5,4,5,,Divergent,Silence,2,6f601dc4-5415-4267-b9f4-5601de880a22
 659,Dirru Spirit Singer,Immortalized Agent,5,6,6,,Divergent,Silence,2,c4bb9261-c34c-4219-b20f-4929d368365f
-660,Hotheaded Crook,Agent,4,3,3,,Lost,Singularity,2,418de8b8-3858-4758-9c1a-c06f2c21ae26
-661,Pin Gentleman Thief,Immortalized Agent,4,3,3,,Lost,Singularity,2,e36d1ad2-57de-48cb-8774-1fede45d2aff
+660,Hotheaded Crook,Agent,4,3,2,,Lost,Singularity,2,418de8b8-3858-4758-9c1a-c06f2c21ae26
+661,Pin Gentleman Thief,Immortalized Agent,4,3,2,,Lost,Singularity,2,e36d1ad2-57de-48cb-8774-1fede45d2aff
 662,Shackle Raider,Agent,6,5,3,Confront,Divergent,Splintergleam,2,3d3cd161-0072-494e-a078-50222e5a152e
 663,Raza the Iron Maiden,Immortalized Agent,6,6,4,Confront/Overpower,Divergent,Splintergleam,2,04085cd2-15f5-4076-855c-79aed94a5570
 664,Iconoclastic Icon,Agent,3,2,3,,Lost,Phasetide,2,b45dd0ca-7d73-4360-a9cc-0587fa809891
