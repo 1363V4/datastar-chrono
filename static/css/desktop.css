@@ -1,0 +1,12 @@
+:root {
+    --m: 32px;
+}
+
+#right {
+    font-size: var(--s);
+}
+
+#answers {
+    width: 90%;
+    gap: var(--xs);
+}
