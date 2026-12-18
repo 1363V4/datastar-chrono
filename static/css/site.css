@@ -3,6 +3,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Audiowide&family=Rajdhani:wght@500;600;700&display=swap");
 
 :root {
+    --m: 27px;
     --bg: #090d13;
     --surface: #111923;
     --surface-raised: #192532;
@@ -22,7 +23,6 @@
 }
 
 body {
-    margin: 0;
     background: var(--bg);
     color: var(--text);
     font-family: var(--font-body);
@@ -57,12 +57,17 @@ a {
 button {
     background-image: url(/static/img/button-lg.webp);
     background-size: cover;
-    aspect-ratio: 365/64;
-    font-family: var(--font-body);
-    font-weight: 700;
+    font-weight: bold;
     text-align: center;
     cursor: pointer;
     border: none;
+}
+
+.ga {
+    width: 100%;
+    > * {
+        text-fit: grow;
+    }
 }
 
 .surface {
@@ -123,11 +128,15 @@ button {
     }
 }*/
 
+#right {
+    font-size: var(--xs);
+}
+
 #answers {
     display: grid;
     grid-template-columns: repeat(8, minmax(0, 1fr));
-    min-width: 80%;
-    gap: var(--xs);
+    width: 98%;
+    gap: var(--xxs);
     > div {
         display: grid;
         grid-template-columns: subgrid;
@@ -135,13 +144,14 @@ button {
     }
 }
 
-#fake {
-    gap: var(--xxs);
-}
-
 #captions {
     color: var(--text-secondary);
     border-radius: var(--m);
+    font-weight: bold;
+}
+
+#fake {
+    gap: var(--xxs);
 }
 
 row {
@@ -152,6 +162,7 @@ row {
         aspect-ratio: 1/1;
         border: 2px solid var(--border);
         border-radius: var(--xxs);
+        overflow: clip;
     }
     span {
         text-align: center;

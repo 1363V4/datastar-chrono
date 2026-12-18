@@ -7,22 +7,41 @@ from settings import MAX_GUESSES
 from utils import get_today
 
 CAPTIONS = (
-    "Agent",
-    "Cost",
-    "Strength",
-    "Durability",
-    "Rarity",
-    "Keywords",
-    "Syndicate",
-    "Set",
+    ["Cost", "Cost"],
+    ["Strength", "Str."],
+    ["Durability", "Dur."],
+    ["Rarity", "Rar."],
+    ["Keywords", "Kw."],
+    ["Set", "Set"],
+    ["Syndicate", "Syn."],
+    ["Agent", "ID"],
 )
+
+CAPTIONS_HTML = f"""
+<div id="captions" class="gc gt-xs glow">
+{
+    "".join(
+        f'''
+    <div data-text="window.outerWidth > 567 ? '{name[0]}' : '{name[1]}'"></div>
+'''
+        for name in CAPTIONS
+    )
+}
+</div>
+"""
 
 HEAD = """
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>CHRONODLE</title>
+    <link rel="icon" href="/static/img/chronodle_icon.png" />
     <link rel="stylesheet" href="/static/css/site.css" />
+    <link
+        rel="stylesheet"
+        media="(width > 567px)"
+        href="/static/css/desktop.css"
+    />
     <script type="importmap">
       { "imports": { "datastar": "https://starbase.zweiundeins.gmbh/c/datastar@5f98646d7d3d/datastar-rocket.js" } }
     </script>
@@ -88,7 +107,6 @@ def game_page():
 <!doctype html>
 <html lang="en">
     {HEAD}
-
     <body>
         <div id="result" class="go gc"></div>
         <div class="gg01d gf gc">
@@ -101,11 +119,9 @@ def game_page():
                 {get_today()}
                 </div>
             </div>
-            <div id="right" class="gc gt-xs">
+            <div id="right" class="gc gt-s">
                 <div id="answers">
-                    <div id="captions" class="gc glow">
-                    {"".join(f"<div>{name}</div>" for name in CAPTIONS)}
-                    </div>
+                    {CAPTIONS_HTML}
                     {board([])}
                 </div>
                 <footer class="gc gt-xs">
@@ -131,13 +147,13 @@ def result_overlay(card, won):
     return f"""
         <div
         id="result"
-        class="go gc gp-m surface"
+        class="go gc gp-m gt-s surface"
         data-signals:_closed="true"
         data-init="setTimeout(() => $_closed=false, 7000)"
         data-show="!$_closed">
-                <h2 class="verdict {state}">{verdict}</h2>
+                <h2 class="gt-l verdict {state}">{verdict}</h2>
                 <p>Agent of the day:</p>
-                <p class="gt-m">{card.name}</p>
+                <p class="gm-xs gt-m">{card.name}</p>
                 <button type="button" data-on:click="$_closed = true">Close</button>
         </div>
         """

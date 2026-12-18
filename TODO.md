@@ -1,8 +1,6 @@
 NEXT
-gitignore
-github
-host
-video (game, code)
+mobile fix
+video (code)
 
 NICE
 queue

@@ -3,8 +3,32 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Chronodle: guess the Chrono card!" />
+        <meta name="keywords" content="chronodle, chrono, ccg, game" />
+        <meta name="author" content="Louis Sunshine" />
+        <link rel="canonical" href="https://chronodle.leg.ovh/" />
+
+        <meta property="og:title" content="Chronodle" />
+        <meta property="og:locale" content="en_US" />
+        <meta
+            property="og:description"
+            content="Chronodle: guess the Chrono card!"
+        />
+        <meta property="og:url" content="https://chronodle.leg.ovh/" />
+        <meta property="og:site_name" content="Chronodle" />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary" />
+        <meta property="twitter:title" content="Chronodle" />
+
         <title>CHRONODLE</title>
+
+        <link rel="icon" href="/static/img/chronodle_icon.png" />
         <link rel="stylesheet" href="/static/css/site.css" />
+        <link
+            rel="stylesheet"
+            media="(width > 567px)"
+            href="/static/css/desktop.css"
+        />
         <script
             type="module"
             src="https://cdn.jsdelivr.net/gh/starfederation/datastar@v1.0.5/bundles/datastar.js"
@@ -17,21 +41,24 @@
     </head>
 
     <body class="gf gc">
-        <h1 class="gt-xl">CHRONODLE</h1>
-        <a href="/game" class="gs">
-            <button>Play</button>
-        </a>
-        <p class="gt-xs">
-            A site by
-            <a href="https://leg.ovh/">Louis Sunshine</a>
-            .
-        </p>
-        <p class="gt-xs">
-            Not an official Chrono product. See
-            <a href="https://www.playchrono.com/">Chrono</a> website.
-        </p>
+        <main>
+            <div class="ga">
+                <h1 class="gt-l">CHRONODLE</h1>
+            </div>
+            <a href="/game" class="gs">
+                <button>Play</button>
+            </a>
+        </main>
         <footer class="gc gt-xs">
-            <p>Build 1.0.1</p>
+            <p class="gt-xs">
+                A site by
+                <a href="https://leg.ovh/">Louis Sunshine</a>
+            </p>
+            <p class="gt-xs">
+                Not an official Chrono product. See
+                <a href="https://www.playchrono.com/">Chrono</a> website.
+            </p>
+            <p>Build 1.1.0</p>
             <p>No cookies. No AI. <a href="/feedback">Feedback?</a></p>
         </footer>
     </body>

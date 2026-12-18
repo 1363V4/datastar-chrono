@@ -27,11 +27,6 @@ async def guesstimate(guess, correct):
     guess = cards[guess]
     correct = cards[correct]
 
-    if guess == correct:
-        value_colors += [(guess.card_id, "green")]
-    else:
-        value_colors += [(guess.card_id, "yellow")]
-
     if guess.cost == correct.cost:
         value_colors += [(guess.cost, "green")]
     elif int(guess.cost) > int(correct.cost):
@@ -66,6 +61,11 @@ async def guesstimate(guess, correct):
     else:
         value_colors += [(f"{keywords}", "red")]
 
+    if guess.set == correct.set:
+        value_colors += [(guess.set, "green")]
+    else:
+        value_colors += [(f"{guess.set}", "red")]
+
     syndicate_img = (
         f"<img src='/static/img/syndicates/{guess.syndicate.lower()}.png' />"
     )
@@ -74,9 +74,9 @@ async def guesstimate(guess, correct):
     else:
         value_colors += [(f"{syndicate_img}", "red")]
 
-    if guess.set == correct.set:
-        value_colors += [(guess.set, "green")]
+    if guess == correct:
+        value_colors += [(guess.card_id, "green")]
     else:
-        value_colors += [(f"{guess.set}", "red")]
+        value_colors += [(guess.card_id, "yellow")]
 
     return value_colors
