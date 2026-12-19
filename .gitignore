@@ -11,3 +11,5 @@ wheels/
 
 # Specific
 /static/img/cards
+db/games.csv
+db/corrects.csv
