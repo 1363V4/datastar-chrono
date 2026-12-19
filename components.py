@@ -151,10 +151,15 @@ def result_overlay(card, won):
         data-signals:_closed="true"
         data-init="setTimeout(() => $_closed=false, 7000)"
         data-show="!$_closed">
-                <h2 class="gt-l verdict {state}">{verdict}</h2>
+                <h2 class="gt-lverdict {state}">{verdict}</h2>
                 <p>Agent of the day:</p>
-                <p class="gm-xs gt-m">{card.name}</p>
-                <button type="button" data-on:click="$_closed = true">Close</button>
+                <p class="gm-xs gt-m glow">{card.name}</p>
+                <div
+                class="gz gc button"
+                data-on:click="$_closed = true">
+                    <img src="/static/img/button-lg.webp" />
+                    <p>Close</p>
+                </div>
         </div>
         """
 
