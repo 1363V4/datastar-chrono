@@ -79,7 +79,7 @@ a {
 }
 
 .glow {
-    box-shadow: 0 0 10px alpha(from var(--primary) / 0.6);
+    text-shadow: 0 0 10px alpha(from var(--primary) / 0.6);
 }
 
 #feedback {

@@ -4,7 +4,7 @@ from uuid import uuid7
 
 import red_pandas as rp
 from settings import MAX_GUESSES
-from utils import get_today
+from utils import get_today_human
 
 CAPTIONS = (
     ["Cost", "Cost"],
@@ -14,7 +14,7 @@ CAPTIONS = (
     ["Keywords", "Kw."],
     ["Set", "Set"],
     ["Syndicate", "Syn."],
-    ["Agent", "ID"],
+    ["Immortalized", "Immo"],
 )
 
 CAPTIONS_HTML = f"""
@@ -116,7 +116,7 @@ def game_page():
                 </a>
                 {SELECT}
                 <div id="date" class="gc gt-xs">
-                {get_today()}
+                {get_today_human()}
                 </div>
             </div>
             <div id="right" class="gc gt-s">

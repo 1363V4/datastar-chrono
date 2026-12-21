@@ -10,6 +10,10 @@ def get_today():
     return time.strftime("%F", time.gmtime())
 
 
+def get_today_human():
+    return time.strftime("%A %d %B %Y", time.gmtime())
+
+
 def correct_of_day(day):
     row = corrects.search(date=day)
     if row is None:  # first guess of the day
@@ -74,9 +78,11 @@ async def guesstimate(guess, correct):
     else:
         value_colors += [(f"{syndicate_img}", "red")]
 
-    if guess == correct:
-        value_colors += [(guess.card_id, "green")]
+    immo_guess = ["No", "Yes"][guess.type == "Immortalized Agent"]
+    immo_correct = ["No", "Yes"][correct.type == "Immortalized Agent"]
+    if immo_guess == immo_correct:
+        value_colors += [(immo_guess, "green")]
     else:
-        value_colors += [(guess.card_id, "yellow")]
+        value_colors += [(immo_guess, "red")]
 
     return value_colors
