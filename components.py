@@ -212,7 +212,7 @@ def result_overlay(results, card, won):
 
 d_recap = {
     'green': "\u2705",
-    'yellow': "\u1F7E0",
+    'yellow': "\u26A1",
     'red': "\u274C"
     # unicode here
 }
