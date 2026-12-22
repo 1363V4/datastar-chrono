@@ -1,5 +1,6 @@
 NEXT
-mobile fix
+cheat
+share
 video (code)
 
 NICE

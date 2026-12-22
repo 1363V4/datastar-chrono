@@ -26,7 +26,6 @@ body {
     background: var(--bg);
     color: var(--text);
     font-family: var(--font-body);
-    font-size: var(--text-base);
 }
 
 main {
@@ -95,7 +94,7 @@ a {
 
 #left {
     background-color: var(--surface);
-    grid-template-rows: var(--xxl) 1fr var(--s);
+    grid-template-rows: var(--xxl) 1fr auto;
     a {
         width: 90%;
         text-fit: grow;
@@ -232,4 +231,32 @@ sb-select {
     --sb-surface-raised: var(--surface-raised);
     --sb-surface-hover: var(--hover);
     scrollbar-color: transparent transparent;
+}
+
+details {
+	cursor: pointer
+}
+
+#share {
+	background: var(--surface-raised);
+	border-bottom: 1px solid var(--secondary);
+	border-radius: var(--xxs);
+	code {
+		display: block;
+		font-family: monospace;
+		color: var(--text-muted);
+	}
+}
+
+sb-copy-button {
+	place-self: start end;
+	&::part(button) {
+		inline-size: var(--m);
+		block-size: var(--m);
+	}
+}
+
+#cheat_on_main {
+	max-width: 666px;
+	align-self: start;
 }

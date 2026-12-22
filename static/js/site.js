@@ -1,5 +1,5 @@
 const duration = 618;
-const delay = 1000;
+const delay = 850;
 
 window.animateRow = (row) => {
   const half = duration / 2;

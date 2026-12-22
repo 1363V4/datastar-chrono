@@ -70,7 +70,7 @@ async def _render(game):
     results = [await guesstimate(guess, correct) for guess in guesses]
     html = h.board(results)
     if game_over(guesses, correct):
-        html += h.result_overlay(cards[correct], won=correct in guesses)
+        html += h.result_overlay(results, cards[correct], won=correct in guesses)
     return html
 
 
@@ -99,6 +99,28 @@ async def guess(r):
     games.update(game, guesses="/".join(guesses))
 
     html = await _render(game)
+    return rd.html(html)
+
+
+@rd.get("/cheat")
+async def cheat(r):
+    html = h.cheat_page()
+    return rd.html(html)
+
+@rd.post("/cheat/<card>")
+async def cheat_post(r):
+    card_id = r.params.get("card")
+    user_id = r.cookies.get("user_id")
+    if not card_id or not user_id or card_id not in AGENTS:
+        return rd.empty()
+
+    card = cards[card_id]
+    delta = [+1, -1][card.type == "Immortalized Agent"]
+    other_card = cards[int(card_id) + delta]
+    html = f'''<div id='cheat'>
+    <p>{card.name} is an <b>{card.type}</b></p>
+    <p>The {other_card.type} is <b>{other_card.name}</b>.</p>
+    </div>'''
     return rd.html(html)
 
 

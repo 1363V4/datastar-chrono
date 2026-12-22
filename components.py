@@ -70,6 +70,18 @@ clearable>
 </sb-select>
 """
 # escape was needed here to fix A'kon bug
+SELECT_CHEAT = f"""
+<sb-select
+class="gm-s"
+options="{escape(json.dumps(AGENTS))}"
+value=""
+data-bind:dropdown
+data-on:change="@post('/cheat/' + $dropdown)"
+placeholder="Pick an agent"
+searchable
+clearable>
+</sb-select>
+"""
 
 
 def keywords(value):
@@ -103,6 +115,7 @@ def board(results):
 
 
 def game_page():
+    # those two texts are static... no need to func
     return f"""
 <!doctype html>
 <html lang="en">
@@ -116,6 +129,7 @@ def game_page():
                 </a>
                 {SELECT}
                 <div id="date" class="gc gt-xs">
+                <a href="/cheat">Forgot an agent's name?</a>
                 {get_today_human()}
                 </div>
             </div>
@@ -133,6 +147,27 @@ def game_page():
 </html>
 """
 
+def cheat_page():
+    return f"""
+<!doctype html>
+<html lang="en">
+    {HEAD}
+    <body class="gf gc gt-s">
+        <main id="cheat_on_main" class="gm-l">
+            <em>"Bro, I swear I know it, it's the immo version of that other thing, but this thing never levels, nobody knows what its name for real..."</em>
+            <p>Don't worry bro, ask and you shall receive:</p>
+            {SELECT_CHEAT}
+            <div id="cheat">
+                Select an Agent and get its Base / Immortalized form.
+            </div>
+        </main>
+        <footer class="gc gt-xs">
+            <p>No cookies. No AI. <a href="/feedback">Feedback?</a></p>
+        </footer>
+    </body>
+</html>
+"""
+
 
 # def dropdown_results(agents):
 #     options = "".join(
@@ -142,7 +177,8 @@ def game_page():
 #     return f'<div id="dropdown_results">{options}</div>'
 
 
-def result_overlay(card, won):
+def result_overlay(results, card, won):
+    recap = share_recap(results)
     verdict, state = ("Victory!", "win") if won else ("Defeat...", "loss")
     return f"""
         <div
@@ -151,9 +187,20 @@ def result_overlay(card, won):
         data-signals:_closed="true"
         data-init="setTimeout(() => $_closed=false, 7000)"
         data-show="!$_closed">
-                <h2 class="gt-lverdict {state}">{verdict}</h2>
+                <h2 class="gt-l verdict {state}">{verdict}</h2>
                 <p>Agent of the day:</p>
-                <p class="gm-xs gt-m glow">{card.name}</p>
+                <p class="gt-m glow">{card.name}</p>
+                <details>
+                    <summary>Share with friends!</summary>
+                    <div id="share" class="gz gt-xs">
+                        <div class="gp-s">
+                            <code><pre>{recap}</pre></code>
+                        </div>
+                        <sb-copy-button
+                        value="{get_today_human()}\n{recap}\nPlay now on https://chronodle.leg.ovh"
+                        ></sb-copy-button>
+                    </div>
+                </details>
                 <div
                 class="gz gc button"
                 data-on:click="$_closed = true">
@@ -163,6 +210,19 @@ def result_overlay(card, won):
         </div>
         """
 
+d_recap = {
+    'green': "\u2705",
+    'yellow': "\u26A1",
+    'red': "\u274C"
+    # unicode here
+}
+
+def share_recap(results):
+    recap = "\n".join(
+        "".join(d_recap.get(square[1]) for square in result) # put emojis
+        for result in results
+    )
+    return recap
 
 def redirect_home():
     return "<body><script>window.location.href = '/'</script></body>"
