@@ -124,7 +124,7 @@ def game_page():
         <div id="result" class="go gc"></div>
         <div class="gg01d gf gc">
             <div id="left" class="gc gt-s">
-                <a href="/">
+                <a href="/" class="ga gc fw">
                     <h1>CHRONODLE</h1>
                 </a>
                 {SELECT}
@@ -212,7 +212,7 @@ def result_overlay(results, card, won):
 
 d_recap = {
     'green': "\u2705",
-    'yellow': "\u26A1",
+    'yellow': "\u1F7E0",
     'red': "\u274C"
     # unicode here
 }

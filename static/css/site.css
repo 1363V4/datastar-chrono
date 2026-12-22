@@ -47,6 +47,19 @@ h4 {
 h1 {
     color: var(--text);
     text-decoration: none;
+    font-size: var(--l);
+    text-align: center;
+}
+
+.ga {
+    > * {
+	    width: 100%;
+        text-fit: grow;
+    }
+}
+
+.fw {
+	width: 100%;
 }
 
 a {
@@ -62,13 +75,6 @@ a {
     text-align: center;
     cursor: pointer;
     border: none;
-}
-
-.ga {
-    width: 100%;
-    > * {
-        text-fit: grow;
-    }
 }
 
 .surface {
@@ -95,13 +101,9 @@ a {
 #left {
     background-color: var(--surface);
     grid-template-rows: var(--xxl) 1fr auto;
-    a {
-        width: 90%;
-        text-fit: grow;
-        /*first time using it yay!*/
-        h1 {
-            color: var(--text-secondary);
-        }
+	h1 {
+		color: var(--text-secondary);
+		width: 90%;
     }
 }
 
